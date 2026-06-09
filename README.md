@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**syawalothman007/syawalothman007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Syawal 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science Graduate interested in Full Stack Development.
+
+## About Me
+
+*  Computer Science Graduate
+*  Interested in Full Stack Development
+*  Currently improving my skills in React, Node.js, and MySQL
+*  Building projects to strengthen my web development portfolio
+
+## Tech Stack
+
+* JavaScript
+* React
+* Node.js
+* MySQL
+* Git & GitHub
+
+## Featured Projects
+
+### ReSellHub | Final Year Project
+
+A marketplace for user to sell and buy second-used item.
+
+### Smart Cafeteria Menu & Queue Management System 
+
+web-based cafeteria ordering and queue management system.
+
+## Contact
+
+* LinkedIn: linkedin.com/in/syawal-othman-97031a21b 
+* Email: syawalothman007@gmail.com
+
