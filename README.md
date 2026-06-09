@@ -1,6 +1,6 @@
 
 
-# Hi, I'm Syawal 
+# Hi, I'm Syawal Othman
 
 Computer Science Graduate interested in Full Stack Development.
 
