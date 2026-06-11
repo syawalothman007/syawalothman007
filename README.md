@@ -12,10 +12,12 @@ Computer Science Graduate interested in Full Stack Development.
 *  Building projects to strengthen my web development portfolio
 
 ## Tech Stack
-
+* HTML
+* CSS
 * JavaScript
 * React
 * Node.js
+* Firebase
 * MySQL
 * Git & GitHub
 
