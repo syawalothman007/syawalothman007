@@ -16,7 +16,6 @@ Computer Science Graduate interested in Full Stack Development.
 * CSS
 * JavaScript
 * React
-* Node.js
 * Firebase
 * MySQL
 * Git & GitHub
