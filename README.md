@@ -8,7 +8,7 @@ Computer Science Graduate interested in Full Stack Development.
 
 *  Computer Science Graduate
 *  Interested in Full Stack Development
-*  Currently improving my skills in React, Node.js, and MySQL
+*  Currently improving my skills in React, and MySQL
 *  Building projects to strengthen my web development portfolio
 
 ## Tech Stack
